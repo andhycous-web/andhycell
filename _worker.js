@@ -1,8 +1,8 @@
 import { connect } from "cloudflare:sockets";
 
 // Variables
-let serviceName = "";
-let APP_DOMAIN = "";
+let serviceName = "andhycous.workers.dev";
+let APP_DOMAIN = "andhycell";
 
 let prxIP = "";
 let cachedPrxList = [];
